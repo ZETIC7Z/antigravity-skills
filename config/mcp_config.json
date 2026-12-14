@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "framer": {
+      "url": "https://mcp.framer.com/mcp",
+      "serverUrl": "https://mcp.framer.com/mcp"
+    },
+    "context7": {
+      "url": "https://mcp.context7.com/mcp",
+      "serverUrl": "https://mcp.context7.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "framer": {
+      "url": "https://mcp.framer.com/mcp",
+      "serverUrl": "https://mcp.framer.com/mcp"
+    },
+    "context7": {
+      "url": "https://context7.com/mcp",
+      "serverUrl": "https://context7.com/mcp"
+    },
+    "jetbrains": {
+      "command": "npx",
+      "args": ["-y", "@jetbrains/mcp-proxy"],
+      "env": {
+        "IDE_PORT": "63342"
+      }
+    }
+  }
+}
