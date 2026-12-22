@@ -19,7 +19,7 @@
 - **`agentic-awesome-skills-hub`**: Direct integration with [`sickn33/agentic-awesome-skills`](https://github.com/sickn33/agentic-awesome-skills) (**3,899+ reusable skills** via `npx agentic-awesome-skills` / AAS Core local catalog).
 
 ### 🌐 Live Flagship Benchmark Built With This Kit
-- **ZETICUZ 3D Cebu Night Flight Showcase** — 28-second seamless zero-cut `Nano Banana 3 2K → Veo 3.1 → >> Extend` flight from SM Seaside over SRP directly across the color-changing CCLEX Bridge, powered by zero-B-frame `GOP 4` RAM-Blob scroll scrubbing.
+- **[ZETICUZ 3D Cebu Night Flight Showcase](https://zeticuz-cebu-flight-3d.vercel.app)** ([Repo](https://github.com/ZETIC7Z/zeticuz-cebu-flight-3d)) — 28-second seamless zero-cut `Nano Banana 3 2K → Veo 3.1 → >> Extend` flight from SM Seaside over SRP directly across the color-changing CCLEX Bridge, powered by zero-B-frame `GOP 4` RAM-Blob scroll scrubbing.
 
 ---
 
