@@ -1,38 +1,49 @@
-# Antigravity Skills, Framer Clone Workflows & IDE Rules (`ZETIC7Z`)
+# Antigravity Skills, Hyper-Realistic 3D Scroll-Motion & IDE Rules (`ZETIC7Z`)
 
-> **Portable cloud-synced library of Antigravity skills, rules, Framer [`Nightteye/uncage`](https://github.com/Nightteye/uncage) rebranding runbooks, JetBrains Educational Pack IDE workflows, and lean remote MCP configurations.**  
-> Built so formatted PCs and new remote cloud sandboxes restore the complete development stack in one command.
+> **Portable cloud-synced master library of Sam Pangilinan's (ZETICUZ) Antigravity skills, always-on hyper-realistic image/video workflows, Google Flow PRO `Veo 3.1 + >> Extend` pipelines, Superpowers, Caveman, [`sickn33/agentic-awesome-skills`](https://github.com/sickn33/agentic-awesome-skills) integration, Framer [`Nightteye/uncage`](https://github.com/Nightteye/uncage) runbooks, JetBrains IDE workflows, and 1-command new-device onboarding.**
 
 ---
 
 ## ✨ What Is Included
 
-- **Framer Clone & Rebrand (`framer-clone-rebrand` & `framer-design-sync`)**: Complete runbooks for cloning any Framer site via `npx @nightteye/uncage <url> -o <slug>`, running locally, preserving full Framer animations & sticky/sheet motion, rendering uncropped mobile book covers, adding desktop intro splash videos, 3D book covers, review source logos, `mailto:` contact forms, dash-free advance SEO + custom `og-image.jpg` + JSON-LD + `sitemap.xml`/`robots.txt`, and `SiteProtection` anti-copy guards.
-- **JetBrains IDE Integration (`jetbrains-ide-integration`)**: Setup and inspection workflows for **JetBrains Educational Pack** IDEs (WebStorm, IntelliJ IDEA Ultimate, PyCharm Pro, GoLand, Rider, CLion, RustRover, DataGrip, PhpStorm, RubyMine) including the `@jetbrains/mcp-proxy` MCP server (`IDE_PORT=63342`) and Qodana CLI checks.
-- **Spec, Plan & Verification Core (`brainstorming`, `writing-plans`, `systematic-debugging`, `verification-before-completion`, `caveman`)**: Structured planning, root-cause debugging, strict completion verification, and low-token responses.
-- **Global Workflow Rules (`rules/workflow.md` / `GEMINI.md`)**: Automatically enforces lightweight `.agent/memory/PROJECT_STATE.md`, `Nightteye/uncage` Framer cloning, standardized `README.md` + `MIT License` on every GitHub push, and mobile tunnel verification.
+### 🎬 Signature ZETICUZ Creative & Standards Core
+- **`scroll-motion-3d-website`**: Always-on **hyper-realistic 8K cinema** standard + exact proven workflow (**Google Flow PRO: `Nano Banana 3 · 2K` Start Frame → `Veo 3.1 - Lite` Segment 1 → native `+` → `Extend` via `Omni 1.2 Flash`**) + **zero-B-frame (`-bf 0`) `GOP 4` `-tune fastdecode` + RAM Blob (`URL.createObjectURL`)** `<2ms` 60fps scroll scrubbing + **Lenis & GSAP ScrollTrigger** + dual/multi visual modes (`Scroll-Scrubbed Video` + `Cinema Plates`) + Bun HTTP-206 `server.js` + Colab GPU (`LTX-Video` / `Wan 2.1`) & Blender 5.3+ backups.
+- **`zeticuz-project-standards`**: Enforces automatic `MIT LICENSE`, standardized `README.md` with Vercel live URL + `Project Structure` + `Developer & Attribution` + `Star History` chart, and **automatic backup sync** back to `ZETIC7Z/antigravity-skills` & Notion Memory after every finished project.
+- **`new-device-onboarding`**: Interactive 1-by-1 chat onboarding checklist to restore runtimes, local `.env` secrets, and verify every MCP/plugin (**Notion, Vercel, GitHub, Google Stitch, Google Colab MCP, Google Flow PRO, Canva, Higgsfield, JetBrains**) on any new PC.
+- **`framer-clone-rebrand` & `framer-design-sync`**: Complete [`Nightteye/uncage`](https://github.com/Nightteye/uncage) Framer clone & rebrand runbooks.
+- **`jetbrains-ide-integration`**: JetBrains Educational Pack IDE workflows + `@jetbrains/mcp-proxy` (`:63342`).
+
+### 🧠 Rich Community & Engineering Suites
+- **Complete `superpowers` Suite**: `brainstorming`, `writing-plans`, `executing-plans`, `subagent-driven-development`, `dispatching-parallel-agents`, `systematic-debugging`, `test-driven-development`, `requesting-code-review`, `receiving-code-review`, `verification-before-completion`, `using-git-worktrees`, `finishing-a-development-branch`, `writing-skills`, `using-superpowers`.
+- **`caveman`**: Ultra-concise low-token communication mode.
+- **`agentic-awesome-skills-hub`**: Direct integration with [`sickn33/agentic-awesome-skills`](https://github.com/sickn33/agentic-awesome-skills) (**3,899+ reusable skills** via `npx agentic-awesome-skills` / AAS Core local catalog).
+
+### 🌐 Live Flagship Benchmark Built With This Kit
+- **ZETICUZ 3D Cebu Night Flight Showcase** — 28-second seamless zero-cut `Nano Banana 3 2K → Veo 3.1 → >> Extend` flight from SM Seaside over SRP directly across the color-changing CCLEX Bridge, powered by zero-B-frame `GOP 4` RAM-Blob scroll scrubbing.
 
 ---
 
-## ⚡ Quick Restore After PC Format
+## ⚡ Quick Restore on Any New Antigravity Device
 
 ### Windows (PowerShell)
 ```powershell
 git clone https://github.com/ZETIC7Z/antigravity-skills.git
 cd antigravity-skills
 .\install.ps1
-# Or include the local JetBrains IDE MCP server bridge (WebStorm / IntelliJ IDEA open):
-.\install.ps1 -IncludeJetBrainsMcp
+# Optional flags:
+.\install.ps1 -IncludeJetBrainsMcp -InstallAwesomeSkills
 ```
 
 ### Linux / macOS / Antigravity Cloud
 ```bash
 git clone https://github.com/ZETIC7Z/antigravity-skills.git
 cd antigravity-skills
-bash ./install.sh
+bash ./install.sh --awesome-skills
 # Or with local JetBrains MCP proxy:
-bash ./install.sh --local-jetbrains
+bash ./install.sh --local-jetbrains --awesome-skills
 ```
+
+> **Security Note (`.env`):** Real API keys and tokens are NEVER stored in this public repository. `install.ps1` creates `~/.gemini/config/.env` from `.env.example` so you can paste your local tokens safely once, then ask Antigravity to run `new-device-onboarding` to walk through connecting every OAuth plugin one-by-one in chat.
 
 ---
 
@@ -41,22 +52,38 @@ bash ./install.sh --local-jetbrains
 ```text
 antigravity-skills/
 ├── config/
-│   ├── mcp_config.json                  # Lean cloud MCP endpoints (Framer + Context7)
+│   ├── mcp_config.json                  # Colab MCP + Framer + Context7
 │   └── mcp_config.local-jetbrains.json  # Desktop MCP config (+ JetBrains IDE proxy :63342)
 ├── rules/
-│   └── workflow.md                      # Global workflow, Uncage & GitHub push rules
+│   └── workflow.md                      # Unified ZETICUZ global rules (mirrored to GEMINI.md)
 ├── skills/
-│   ├── brainstorming/
-│   ├── caveman/
+│   ├── agentic-awesome-skills-hub/      # sickn33/agentic-awesome-skills (3,899+ catalog)
+│   ├── brainstorming/                   # Superpowers suite (14 skills)
+│   ├── caveman/                         # Low-token terse mode
+│   ├── dispatching-parallel-agents/
+│   ├── executing-plans/
+│   ├── finishing-a-development-branch/
 │   ├── framer-clone-rebrand/
 │   ├── framer-design-sync/
 │   ├── jetbrains-ide-integration/
+│   ├── new-device-onboarding/           # 1-by-1 MCP & plugin connection runbook
+│   ├── receiving-code-review/
+│   ├── requesting-code-review/
+│   ├── scroll-motion-3d-website/        # Hyper-realistic Flow Veo 3.1 + RAM-Blob 3D skill
+│   ├── subagent-driven-development/
 │   ├── systematic-debugging/
+│   ├── test-driven-development/
+│   ├── using-git-worktrees/
+│   ├── using-superpowers/
 │   ├── verification-before-completion/
-│   └── writing-plans/
-├── GEMINI.md                            # Mirror of workflow.md for hierarchical discovery
-├── install.sh                           # Linux/macOS/Cloud restore script
-├── install.ps1                          # Windows PowerShell restore script
+│   ├── writing-plans/
+│   ├── writing-skills/
+│   └── zeticuz-project-standards/       # Auto README + MIT + Star History + Auto-Sync
+├── .env.example                         # Local secret variable template (gitignored .env)
+├── .gitignore
+├── GEMINI.md                            # Master global Antigravity rules
+├── install.ps1                          # Windows 1-command restore + .env loader
+├── install.sh                           # Linux/macOS/Cloud 1-command restore
 ├── LICENSE                              # MIT License
 └── README.md
 ```
@@ -71,6 +98,7 @@ SITE DEVELOPED BY: Sam Pangilinan · © 2026
 
 - **Portfolio**: [https://www.zeticuz.xyz/](https://www.zeticuz.xyz/)
 - **GitHub**: [@ZETIC7Z](https://github.com/ZETIC7Z)
+- **YouTube**: [@ZETICUZ](https://www.youtube.com/@ZETICUZ)
 
 ---
 

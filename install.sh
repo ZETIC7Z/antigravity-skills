@@ -1,20 +1,47 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+INCLUDE_JETBRAINS=false
+INSTALL_AWESOME=false
+for arg in "$@"; do
+  case "$arg" in
+    --local-jetbrains) INCLUDE_JETBRAINS=true ;;
+    --awesome-skills) INSTALL_AWESOME=true ;;
+  esac
+done
+
 REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+AGENT_DIR="$HOME/.agent"
+GEMINI_CONFIG="$HOME/.gemini/config"
+GEMINI_AGY="$HOME/.gemini/antigravity"
 
-mkdir -p "$HOME/.agent/skills" "$HOME/.agent/rules" "$HOME/.gemini/config/skills" "$HOME/.gemini/antigravity"
-cp -R "$REPO_DIR/skills/." "$HOME/.agent/skills/"
-cp -R "$REPO_DIR/skills/." "$HOME/.gemini/config/skills/"
-cp -R "$REPO_DIR/rules/." "$HOME/.agent/rules/"
-cp "$REPO_DIR/rules/workflow.md" "$HOME/.gemini/config/GEMINI.md"
+mkdir -p "$AGENT_DIR/skills" "$AGENT_DIR/rules" "$GEMINI_CONFIG/skills" "$GEMINI_AGY"
 
-if [[ "${1:-}" == "--local-jetbrains" ]]; then
-  cp "$REPO_DIR/config/mcp_config.local-jetbrains.json" "$HOME/.gemini/config/mcp_config.json"
-  cp "$REPO_DIR/config/mcp_config.local-jetbrains.json" "$HOME/.gemini/antigravity/mcp_config.json"
+cp -R "$REPO_DIR/skills/"* "$AGENT_DIR/skills/"
+cp -R "$REPO_DIR/skills/"* "$GEMINI_CONFIG/skills/"
+cp -R "$REPO_DIR/rules/"* "$AGENT_DIR/rules/"
+cp "$REPO_DIR/GEMINI.md" "$GEMINI_CONFIG/GEMINI.md"
+
+if [ "$INCLUDE_JETBRAINS" = true ]; then
+  MCP_SRC="$REPO_DIR/config/mcp_config.local-jetbrains.json"
 else
-  cp "$REPO_DIR/config/mcp_config.json" "$HOME/.gemini/config/mcp_config.json"
-  cp "$REPO_DIR/config/mcp_config.json" "$HOME/.gemini/antigravity/mcp_config.json"
+  MCP_SRC="$REPO_DIR/config/mcp_config.json"
+fi
+cp "$MCP_SRC" "$GEMINI_CONFIG/mcp_config.json"
+cp "$MCP_SRC" "$GEMINI_AGY/mcp_config.json"
+
+if [ ! -f "$GEMINI_CONFIG/.env" ]; then
+  cp "$REPO_DIR/.env.example" "$GEMINI_CONFIG/.env"
+  echo "[!] Created $GEMINI_CONFIG/.env from template — add your local tokens there (never commit to Git)."
 fi
 
-echo "Installed Antigravity skills, rules, and MCP config into $HOME/.agent and $HOME/.gemini"
+if [ "$INSTALL_AWESOME" = true ]; then
+  CATALOG_DIR="$GEMINI_CONFIG/awesome-skills-catalog"
+  if [ ! -d "$CATALOG_DIR" ]; then
+    git clone --depth 1 https://github.com/sickn33/agentic-awesome-skills.git "$CATALOG_DIR"
+  else
+    git -C "$CATALOG_DIR" pull --ff-only
+  fi
+fi
+
+echo "ZETICUZ Antigravity skills, rules, and MCP config restored to $AGENT_DIR and $GEMINI_CONFIG"

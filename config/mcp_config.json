@@ -1,5 +1,11 @@
 {
   "mcpServers": {
+    "colab-mcp": {
+      "command": "uvx",
+      "args": [
+        "git+https://github.com/googlecolab/colab-mcp"
+      ]
+    },
     "framer": {
       "url": "https://mcp.framer.com/mcp",
       "serverUrl": "https://mcp.framer.com/mcp"

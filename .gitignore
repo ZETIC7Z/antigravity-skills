@@ -1,0 +1,13 @@
+# Local secrets & environment files (NEVER commit real tokens!)
+.env
+.env.local
+.env.*.local
+*.secret
+*.key
+
+# OS / Editor / Build junk
+.DS_Store
+Thumbs.db
+node_modules/
+dist/
+.vercel/
